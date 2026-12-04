@@ -1,4 +1,4 @@
+using SIMPLE MERN VITE
 
-
-#1. backend:https://full-stack-deployment-4t2p.onrender.com
-#2. frontend: https://full-stack-deployment-1-7jyp.onrender.com
+deployment link :
+https://simple-mern-vite-4z0r.onrender.com
